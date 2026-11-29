@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/rigor-site/sw.js', { scope: '/rigor-site/' })})}
